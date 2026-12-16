@@ -1,16 +1,15 @@
 {
- "updated_utc": "2026-12-15 15:35 UTC",
+ "updated_utc": "2026-12-16 09:35 UTC",
  "items": [
   {
    "symbol": "VOO",
    "name": "VOO 标普500 ETF",
    "kind": "holding",
-   "price": 638.92,
-   "change": -2.1,
-   "change_pct": -0.33,
-   "period_pct": -7.99,
+   "price": NaN,
+   "change": NaN,
+   "change_pct": NaN,
+   "period_pct": NaN,
    "dates": [
-    "09-15",
     "09-16",
     "09-17",
     "09-18",
@@ -77,7 +76,6 @@
     "12-15"
    ],
    "closes": [
-    694.41,
     691.46,
     699.23,
     699.98,
@@ -141,19 +139,18 @@
     646.73,
     648.43,
     641.02,
-    638.92
+    NaN
    ]
   },
   {
    "symbol": "^GSPC",
    "name": "标普500指数",
    "kind": "index",
-   "price": 6959.12,
-   "change": -25.46,
-   "change_pct": -0.36,
-   "period_pct": -8.26,
+   "price": NaN,
+   "change": NaN,
+   "change_pct": NaN,
+   "period_pct": NaN,
    "dates": [
-    "09-15",
     "09-16",
     "09-17",
     "09-18",
@@ -220,7 +217,6 @@
     "12-15"
    ],
    "closes": [
-    7585.73,
     7551.81,
     7637.76,
     7650.5,
@@ -284,19 +280,18 @@
     7046.57,
     7066.17,
     6984.58,
-    6959.12
+    NaN
    ]
   },
   {
    "symbol": "^IXIC",
    "name": "纳斯达克综合指数",
    "kind": "index",
-   "price": 23325.13,
-   "change": 16.38,
-   "change_pct": 0.07,
-   "period_pct": -10.22,
+   "price": NaN,
+   "change": NaN,
+   "change_pct": NaN,
+   "period_pct": NaN,
    "dates": [
-    "09-15",
     "09-16",
     "09-17",
     "09-18",
@@ -363,7 +358,6 @@
     "12-15"
    ],
    "closes": [
-    25981.57,
     25978.43,
     26418.3,
     26522.54,
@@ -427,19 +421,18 @@
     23334.34,
     23587.96,
     23308.75,
-    23325.13
+    NaN
    ]
   },
   {
    "symbol": "^DJI",
    "name": "道琼斯工业指数",
    "kind": "index",
-   "price": 48114.08,
-   "change": -385.47,
-   "change_pct": -0.79,
-   "period_pct": -7.64,
+   "price": NaN,
+   "change": NaN,
+   "change_pct": NaN,
+   "period_pct": NaN,
    "dates": [
-    "09-15",
     "09-16",
     "09-17",
     "09-18",
@@ -506,7 +499,6 @@
     "12-15"
    ],
    "closes": [
-    52093.11,
     51461.9,
     51778.04,
     51682.64,
@@ -570,19 +562,18 @@
     49148.59,
     48993.88,
     48499.55,
-    48114.08
+    NaN
    ]
   },
   {
    "symbol": "NVDA",
    "name": "英伟达",
    "kind": "watch",
-   "price": 120.76,
-   "change": -2.86,
-   "change_pct": -2.31,
-   "period_pct": -42.99,
+   "price": NaN,
+   "change": NaN,
+   "change_pct": NaN,
+   "period_pct": NaN,
    "dates": [
-    "09-15",
     "09-16",
     "09-17",
     "09-18",
@@ -649,7 +640,6 @@
     "12-15"
    ],
    "closes": [
-    211.83,
     213.56,
     218.99,
     221.92,
@@ -713,19 +703,18 @@
     125.57,
     127.53,
     123.62,
-    120.76
+    NaN
    ]
   },
   {
    "symbol": "AAPL",
    "name": "苹果",
    "kind": "watch",
-   "price": 329.25,
-   "change": -3.42,
-   "change_pct": -1.03,
-   "period_pct": -0.56,
+   "price": NaN,
+   "change": NaN,
+   "change_pct": NaN,
+   "period_pct": NaN,
    "dates": [
-    "09-15",
     "09-16",
     "09-17",
     "09-18",
@@ -792,7 +781,6 @@
     "12-15"
    ],
    "closes": [
-    331.09,
     332.16,
     336.74,
     335.87,
@@ -856,19 +844,18 @@
     341.43,
     338.65,
     332.67,
-    329.25
+    NaN
    ]
   },
   {
    "symbol": "TSLA",
    "name": "特斯拉",
    "kind": "watch",
-   "price": 369.92,
-   "change": 7.35,
-   "change_pct": 2.03,
-   "period_pct": 3.74,
+   "price": NaN,
+   "change": NaN,
+   "change_pct": NaN,
+   "period_pct": NaN,
    "dates": [
-    "09-15",
     "09-16",
     "09-17",
     "09-18",
@@ -935,7 +922,6 @@
     "12-15"
    ],
    "closes": [
-    356.58,
     358.08,
     366.2,
     364.27,
@@ -999,7 +985,7 @@
     347.87,
     349.17,
     362.57,
-    369.92
+    NaN
    ]
   }
  ],
