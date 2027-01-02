@@ -1,14 +1,14 @@
 {
- "updated_utc": "2027-01-01 02:00 UTC",
+ "updated_utc": "2027-01-02 02:08 UTC",
  "items": [
   {
    "symbol": "VOO",
    "name": "VOO 标普500 ETF",
    "kind": "holding",
-   "price": NaN,
-   "change": NaN,
-   "change_pct": NaN,
-   "period_pct": NaN,
+   "price": 665.01,
+   "change": -5.85,
+   "change_pct": -0.87,
+   "period_pct": -5.03,
    "dates": [
     "10-01",
     "10-02",
@@ -139,7 +139,7 @@
     679.22,
     676.87,
     670.86,
-    NaN
+    665.01
    ]
   },
   {
@@ -569,10 +569,10 @@
    "symbol": "NVDA",
    "name": "英伟达",
    "kind": "watch",
-   "price": NaN,
-   "change": NaN,
-   "change_pct": NaN,
-   "period_pct": NaN,
+   "price": 134.85,
+   "change": -1.82,
+   "change_pct": -1.33,
+   "period_pct": -41.49,
    "dates": [
     "10-01",
     "10-02",
@@ -703,17 +703,17 @@
     141.85,
     140.11,
     136.67,
-    NaN
+    134.85
    ]
   },
   {
    "symbol": "AAPL",
    "name": "苹果",
    "kind": "watch",
-   "price": NaN,
-   "change": NaN,
-   "change_pct": NaN,
-   "period_pct": NaN,
+   "price": 337.33,
+   "change": -2.65,
+   "change_pct": -0.78,
+   "period_pct": 2.2,
    "dates": [
     "10-01",
     "10-02",
@@ -844,17 +844,17 @@
     343.76,
     343.4,
     339.98,
-    NaN
+    337.33
    ]
   },
   {
    "symbol": "TSLA",
    "name": "特斯拉",
    "kind": "watch",
-   "price": NaN,
-   "change": NaN,
-   "change_pct": NaN,
-   "period_pct": NaN,
+   "price": 389.99,
+   "change": 2.45,
+   "change_pct": 0.63,
+   "period_pct": 10.13,
    "dates": [
     "10-01",
     "10-02",
@@ -985,7 +985,7 @@
     385.83,
     384.24,
     387.54,
-    NaN
+    389.99
    ]
   }
  ],
